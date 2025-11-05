@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository and the associated manuscript when available."
+title: "Leak-controlled, reproducible next-day staffing-pressure forecasting from NHS SitRep flows: a provider-day prototype"
+version: "1.0.0"
+date-released: "2025-11-05"
+license: MIT
+
+authors:
+  - family-names: "Lumintu"
+    given-names: "Ida"
+    orcid: "https://orcid.org/0009-0007-8266-6963"
+
+repository-code: "https://github.com/megumi72/nhs-spi-forecasting"
+keywords:
+  - forecasting
+  - calibration
+  - healthcare operations
+  - NHS England
+  - staffing pressure index
+
+preferred-citation:
+  type: unpublished
+  title: "Leak-controlled, reproducible next-day staffing-pressure forecasting from NHS SitRep flows: a provider-day prototype"
+  authors:
+    - family-names: "Lumintu"
+      given-names: "Ida"
+      orcid: "https://orcid.org/0009-0007-8266-6963"
+  year: 2025
+  notes: "Manuscript submitted to BMJ Health & Care Informatics."

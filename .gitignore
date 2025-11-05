@@ -1,0 +1,11 @@
+# raw data
+data_raw/
+
+# heavy outputs 
+outputs/data/
+outputs/audit/
+outputs/figs/
+
+# Python junk
+__pycache__/
+*.pyc
